@@ -1,7 +1,5 @@
 <?php
-// 
-// 
-// 
+
 namespace App\Exports;
 use Illuminate\Support\Carbon;
 use Maatwebsite\Excel\Concerns\FromCollection;
