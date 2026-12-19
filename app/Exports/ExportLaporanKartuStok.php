@@ -83,4 +83,3 @@ class ExportLaporanKartuStok implements FromCollection, WithHeadings, WithCustom
         ];
     }
 }
-// 
