@@ -22,8 +22,7 @@ class ExportBasicLaporanTransaksi implements FromCollection, WithHeadings, WithC
         $this->tanggalAwal = $tanggalAwal;
         $this->tanggalAkhir = $tanggalAkhir;
     }
-// 
-// 
+
     public function collection()
     {
         $result = collect();
