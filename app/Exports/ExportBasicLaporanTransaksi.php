@@ -1,7 +1,6 @@
 <?php
 
 namespace App\Exports;
-// 
 use Illuminate\Support\Carbon;
 use Maatwebsite\Excel\Concerns\FromCollection;
 use Maatwebsite\Excel\Concerns\WithCustomStartCell;
@@ -9,7 +8,7 @@ use Maatwebsite\Excel\Concerns\WithEvents;
 use Maatwebsite\Excel\Concerns\WithHeadings;
 use Maatwebsite\Excel\Events\AfterSheet;
 use PHPUnit\Metadata\After;
-
+// 
 class ExportBasicLaporanTransaksi implements FromCollection, WithHeadings, WithCustomStartCell, WithEvents
 {
     /**
