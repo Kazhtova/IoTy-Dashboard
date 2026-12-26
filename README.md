@@ -8,7 +8,7 @@
 
 ---
 
-## Fea
+## Feature
 
 tures (Fitur)
 
