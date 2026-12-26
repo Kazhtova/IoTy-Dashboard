@@ -6,8 +6,6 @@
 >
 > 
 
----
-
 ## Feature
 
 tures (Fitur)
