@@ -1,8 +1,5 @@
 # Invenkoryz - Inventory Management System
 
----
-
-
 
 ---
 
